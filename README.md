@@ -175,3 +175,4 @@ psql -U albin_user -d albion_market -c "SHOW DATABASES;"
 [Inserir licença aqui - por padrão Apache 2.0 ou MIT]
 Teste Pair Extraordinaire
 PR VitoriaAngelozzi
+
